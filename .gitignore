@@ -6,3 +6,10 @@ legalpermit-server
 # Persisted state store (seeded at runtime)
 /data/
 *.tmp
+
+# Log runtime lokal (redirect stdout/stderr saat menjalankan service) —
+# artefak mesin masing-masing, jangan pernah masuk repo.
+run.local.*
+local.err
+local.out
+run.log
